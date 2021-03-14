@@ -7,6 +7,8 @@ struct C {
 };
 ```
 
+[Testing links](#my-first-github-wiki)
+
 ***
 
 > This is a quote that
