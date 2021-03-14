@@ -1,0 +1,1 @@
+A sidebar with some content.
